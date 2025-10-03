@@ -1,0 +1,12 @@
+{
+  "default": [
+    "studio_light.jpg::1.2",
+    "fabric_texture.jpg"
+  ],
+  "cat": [
+    "cat_fur.jpg::1.5"
+  ],
+  "dog": [
+    "dog_pose.png"
+  ]
+}
