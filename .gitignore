@@ -1,23 +1,40 @@
-# Python
-venv/
+﻿# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
 
-# Локальные медиа/артефакты
-assets/
-out/
-tri_in/
-tri_out/
-bgm/
-style_refs/
+# IDE
+.vscode/
+.idea/
+
+# Логи/кэш
+*.log
+*.tmp
+*.DS_Store
+
+# Проектные рабочие папки (не в репо)
+out
+tri_out
+tri_in
+bgm
+style_refs
+assets
+
+# Медиа по умолчанию
 *.mp4
+*.mov
+*.webm
+*.mkv
 *.wav
+*.mp3
 *.m4a
+*.aac
+*.flac
+*.ogg
 
-# Секреты/индексы
+# Секреты
 .env
 client_secret.json
 token*.json
-yt_token_choice.txt
-uploaded_index.json
-dance_index.json
+YT_TOKEN*.json
