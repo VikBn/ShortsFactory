@@ -1,19 +1,23 @@
-out/
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Локальные медиа/артефакты
 assets/
+out/
 tri_in/
 tri_out/
 bgm/
 style_refs/
-__pycache__/
 *.mp4
-*.mov
-*.webm
 *.wav
-*.mp3
 *.m4a
 
+# Секреты/индексы
 .env
 client_secret.json
 token*.json
 yt_token_choice.txt
 uploaded_index.json
+dance_index.json
